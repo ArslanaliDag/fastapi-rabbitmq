@@ -1,0 +1,4 @@
+venv/
+.git/
+.vscode/
+fastapi_app/__pycache__
